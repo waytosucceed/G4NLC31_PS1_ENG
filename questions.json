@@ -1,0 +1,232 @@
+{
+  "heading": "Interjections",
+  "topics": [
+    {
+      "heading": "Interjections",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "______! I just scored the winning goal in our soccer game!",
+    "options": [
+      { "text": "Oops" },
+      { "text": "Yippee" },
+      { "text": "Uh" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "______! I accidentally spilt juice all over my homework!",
+    "options": [
+      { "text": "Oh no" },
+      { "text": "Hurray" },
+      { "text": "Wow" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "______! Look at that beautiful rainbow in the sky!",
+    "options": [
+      { "text": "Ouch" },
+      { "text": "Wow" },
+      { "text": "Shh" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "______! My little brother just drew on my favourite book!",
+    "options": [
+      { "text": "Ahem" },
+      { "text": "Oh dear" },
+      { "text": "Phew" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "______! I found a worm in my apple!",
+    "options": [
+      { "text": "Yippee" },
+      { "text": "Hurray" },
+      { "text": "Ew" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "\"________! I forgot my lunch at home,\" said Tom sadly.",
+    "options": [
+      { "text": "Yippee" },
+      { "text": "Wow" },
+      { "text": "Alas" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "\"________! That hot pizza burned my tongue,\" exclaimed Sarah.",
+    "options": [
+      { "text": "Ouch" },
+      { "text": "Wow" },
+      { "text": "Yay" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "\"________! We won the game!\" cheered the team.",
+    "options": [
+      { "text": "Alas" },
+      { "text": "Hurray" },
+      { "text": "Ouch" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "\"________! I didn't expect to see you here,\" said Mom in surprise.",
+    "options": [
+      { "text": "Oh" },
+      { "text": "Phew" },
+      { "text": "Yippee" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "\"________! Look at that beautiful rainbow,\" gasped Emma.",
+    "options": [
+      { "text": "Ouch" },
+      { "text": "Wow" },
+      { "text": "Oh" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "What emotion does \"Hurray\" express?",
+    "options": [
+      { "text": "Anger" },
+      { "text": "Happiness" },
+      { "text": "Confusion" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "What emotion does \"Ouch\" express?",
+    "options": [
+      { "text": "Pain" },
+      { "text": "Surprise" },
+      { "text": "Boredom" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Which sentence uses an interjection at the end?",
+    "options": [
+      { "text": "Wow! That's a big dog." },
+      { "text": "I can't believe we won the game, yay!" },
+      { "text": "Ouch, that really hurt." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "\"________, I guess we should start cleaning up now,\" said Lisa reluctantly.",
+    "options": [
+      { "text": "Well" },
+      { "text": "Oh" },
+      { "text": "Yippee" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "What does the interjection \"Bravo!\" express?",
+    "options": [
+      { "text": "Anger" },
+      { "text": "Approval or praise" },
+      { "text": "Confusion" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "\"________, what do you think you're doing?\" asked the teacher.",
+    "options": [
+      { "text": "Oh" },
+      { "text": "Wow" },
+      { "text": "Hey" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "What emotion does \"Wow\" express?",
+    "options": [
+      { "text": "Disgust" },
+      { "text": "Amazement" },
+      { "text": "Fear" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "What emotion does \"Ew\" express?",
+    "options": [
+      { "text": "Excitement" },
+      { "text": "Disgust" },
+      { "text": "Sadness" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "What emotion does \"Shh\" express?",
+    "options": [
+      { "text": "A need for quiet" },
+      { "text": "Surprise" },
+      { "text": "Happiness" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "What emotion does \"Phew\" express?",
+    "options": [
+      { "text": "Relief" },
+      { "text": "Fear" },
+      { "text": "Confusion" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word frayed mean in this sentence? <br>The frayed pages of the old book showed its age.",
+    "options": [
+      { "text": "Torn or worn out at the edges" },
+      { "text": "Brand new and shiny" },
+      { "text": "Covered with dust" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": "Which sentence correctly uses the word muttered?",
+    "options": [
+      { "text": "She muttered her secrets loudly in class." },
+      { "text": "He muttered a soft reply that was hard to hear." },
+      { "text": "They muttered while dancing on stage." }
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
